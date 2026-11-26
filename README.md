@@ -1,6 +1,7 @@
 # autorunspy
-
 Read a Sysinternals Autoruns snapshot on Linux and open it as a table in the browser.
+
+<img width="1390" height="698" alt="image" src="https://github.com/user-attachments/assets/e474837f-acb0-47a2-8c5a-b8a6291b0370" />
 
 ## Install
 
